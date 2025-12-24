@@ -1,0 +1,13 @@
+{
+  "name": "aiep/pulseras-nfc",
+  "description": "Prototipo MVC PHP - Pulseras NFC",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  }
+}
